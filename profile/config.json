@@ -1,0 +1,79 @@
+{
+  "username": "malrobust",
+  "name": "SUBHADIP",
+  "role": "Cybersecurity learner · Bug bounty hunter · TryHackMe Top 1%",
+  "location": "Kolkata, India",
+  "photo": "logo.png",
+  "about": [
+    {
+      "message": "learn: broken access control, IDOR, API security",
+      "date": "this week"
+    },
+    {
+      "message": "hunt: web bug bounty and VDP research on HackerOne",
+      "date": "ongoing"
+    },
+    {
+      "message": "rank: reach TryHackMe Top 1%",
+      "date": "milestone"
+    },
+    {
+      "message": "practice: 100+ labs completed on TryHackMe",
+      "date": "earlier"
+    }
+  ],
+  "stack": [
+    "Kali Linux",
+    "Burp Suite",
+    "Nmap",
+    "Subfinder",
+    "httpx",
+    "ffuf",
+    "Nuclei",
+    "Katana",
+    "waybackurls",
+    "gau",
+    "Python",
+    "Bash",
+    "Git",
+    "Firefox",
+    "Obsidian",
+    "VS Code"
+  ],
+  "projects": [],
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/malrobust",
+      "icon": "github"
+    },
+    {
+      "label": "TryHackMe",
+      "url": "https://tryhackme.com/p/malrobust",
+      "icon": "tryhackme",
+      "note": "Top 1%"
+    },
+    {
+      "label": "HackerOne",
+      "url": "https://hackerone.com/subhadeep-sec",
+      "icon": "hackerone"
+    },
+    {
+      "label": "Portfolio",
+      "url": "https://malrobust.github.io",
+      "icon": "web"
+    }
+  ],
+  "skills": [
+    "Web App Testing",
+    "OWASP Top 10",
+    "SQL Injection",
+    "IDOR",
+    "Access Control",
+    "API Security",
+    "XSS",
+    "Recon",
+    "Subdomain Enum",
+    "Prompt Injection"
+  ]
+}
